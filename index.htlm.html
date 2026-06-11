@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mangel Streaming Online - Soluciones Digitales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800">
+
+    <div class="w-full min-h-screen flex items-center justify-center p-4 sm:p-6" x-data="appData()">
+        
+        <!-- Main Card -->
+        <div class="w-full max-w-sm bg-white rounded-3xl overflow-hidden shadow-xl border border-slate-200">
+            
+            <!-- Banner -->
+            <div class="w-full h-32 bg-slate-200">
+                <img src="https://i.postimg.cc/Qx5yVZtt/Whats-App-Image-2026-06-10-at-4-13-16-PM-(1).jpg" alt="Banner" class="w-full h-full object-cover">
+            </div>
+
+            <!-- Perfil -->
+            <div class="relative text-center px-6 -mt-12 pb-4">
+                <img class="w-24 h-24 rounded-full mx-auto border-4 border-white shadow-lg bg-slate-100" src="https://i.postimg.cc/3N2QK5G9/Whats-App-Image-2026-06-10-at-1-45-32-PM.jpg" alt="Perfil">
+                <h1 class="text-xl font-bold mt-3 text-slate-900">MANGEL STREAMING ONLINE</h1>
+                <p class="text-indigo-600 font-semibold text-xs mt-1 uppercase tracking-widest">Soluciones Digitales</p>
+                <p class="text-slate-500 text-sm mt-3 px-2 italic">"Somos un ecosistema de soluciones. Contáctanos para tener el gusto de atenderte."</p>
+            </div>
+
+            <!-- Redes Sociales y Contactos -->
+            <div class="px-6 py-4">
+                <div class="grid grid-cols-4 gap-3">
+                    <a href="https://wa.me/573152132737?text=Buen%20d%C3%ADa,%20soy%20tu%20cliente,%20vi%20tu%20tarjeta%20y%20me%20interesa%20el%20servicio%20de:%20" class="flex flex-col items-center group"><div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 text-emerald-600 flex items-center justify-center group-hover:bg-emerald-50 transition"><i class="fa-brands fa-whatsapp fa-lg"></i></div><p class="text-[9px] mt-1 font-bold text-slate-400 uppercase text-center">WhatsApp</p></a>
+                    <a href="tel:+573152132737" class="flex flex-col items-center group"><div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 text-blue-600 flex items-center justify-center group-hover:bg-blue-50 transition"><i class="fa-solid fa-phone"></i></div><p class="text-[9px] mt-1 font-bold text-slate-400 uppercase text-center">Llamar</p></a>
+                    <a href="https://www.facebook.com/share/18PEetYd5h/" class="flex flex-col items-center group"><div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 text-blue-700 flex items-center justify-center group-hover:bg-blue-50 transition"><i class="fa-brands fa-facebook-f"></i></div><p class="text-[9px] mt-1 font-bold text-slate-400 uppercase text-center">FB</p></a>
+                    <a href="https://www.instagram.com/mangelstreamingonline?igsh=bTdvYWxiZnIwcWtn" class="flex flex-col items-center group"><div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 text-pink-600 flex items-center justify-center group-hover:bg-pink-50 transition"><i class="fa-brands fa-instagram"></i></div><p class="text-[9px] mt-1 font-bold text-slate-400 uppercase text-center">Insta</p></a>
+                    <a href="https://www.tiktok.com/@mangel_streaming_?_r=1&_t=ZS-975HeHyecq5" class="flex flex-col items-center group"><div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 text-slate-900 flex items-center justify-center group-hover:bg-slate-50 transition"><i class="fa-brands fa-tiktok"></i></div><p class="text-[9px] mt-1 font-bold text-slate-400 uppercase text-center">TikTok</p></a>
+                    <a href="https://mangelstreamingonline.wordpress.com" class="flex flex-col items-center group"><div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 text-cyan-600 flex items-center justify-center group-hover:bg-cyan-50 transition"><i class="fa-solid fa-globe"></i></div><p class="text-[9px] mt-1 font-bold text-slate-400 uppercase text-center">Web</p></a>
+                    <button @click="scheduleModal = true" class="flex flex-col items-center group"><div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 text-amber-600 flex items-center justify-center group-hover:bg-amber-50 transition"><i class="fa-solid fa-clock"></i></div><p class="text-[9px] mt-1 font-bold text-slate-400 uppercase text-center">Horario</p></button>
+                    <button @click="aiModal = true" class="flex flex-col items-center group"><div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 text-indigo-600 flex items-center justify-center group-hover:bg-indigo-50 transition"><i class="fa-solid fa-robot"></i></div><p class="text-[9px] mt-1 font-bold text-slate-400 uppercase text-center">IA Bot</p></button>
+                </div>
+            </div>
+
+            <!-- Portafolio -->
+            <div class="px-6 py-4">
+                <h2 class="text-slate-800 font-bold text-[10px] mb-3 uppercase tracking-wider border-b pb-2 flex items-center">
+                    <span class="w-1 h-3 bg-indigo-600 mr-2 rounded-full"></span> Portafolio / Galería
+                </h2>
+                <div class="grid grid-cols-3 gap-2">
+                    <img src="https://i.postimg.cc/PvfR472M/Whats-App-Image-2026-06-10-at-1-46-20-PM.jpg" class="aspect-square object-cover rounded-lg">
+                    <img src="https://i.postimg.cc/f3XpTmVN/Whats-App-Image-2026-06-10-at-1-45-26-PM-(1).jpg" class="aspect-square object-cover rounded-lg">
+                    <img src="https://i.postimg.cc/5HvTNLXb/Whats-App-Image-2026-06-10-at-1-45-26-PM.jpg" class="aspect-square object-cover rounded-lg">
+                    <img src="https://i.postimg.cc/4KtqNVYT/Whats-App-Image-2026-06-10-at-1-45-27-PM-(1).jpg" class="aspect-square object-cover rounded-lg">
+                    <img src="https://i.postimg.cc/ygH5JxRP/Whats-App-Image-2026-06-10-at-1-45-27-PM.jpg" class="aspect-square object-cover rounded-lg">
+                    <img src="https://i.postimg.cc/S2h5XR9c/Whats-App-Image-2026-06-10-at-1-45-27-PM-(4).jpg" class="aspect-square object-cover rounded-lg">
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="px-6 py-4">
+                <a href="https://servicios-mangelstreamingonline.netlify.app/" class="block w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3.5 rounded-xl font-bold text-center transition shadow-lg text-sm uppercase tracking-wide">Adquirir Servicios</a>
+                <div class="flex gap-2 mt-3">
+                    <button @click="saveContact()" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 py-3 rounded-xl font-bold text-xs transition">Guardar Contacto</button>
+                    <button @click="shareCard()" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 py-3 rounded-xl font-bold text-xs transition">Compartir</button>
+                </div>
+            </div>
+            
+            <!-- Footer -->
+            <div class="text-center py-2 text-[9px] text-slate-400 border-t">
+                Realizado por Mangel Publicidad Digital
+            </div>
+
+            <!-- Modales -->
+            <div x-show="aiModal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center z-50 p-4" style="display: none;">
+                <div @click.away="aiModal = false" class="bg-white rounded-3xl p-6 max-w-sm w-full shadow-2xl flex flex-col h-[400px]">
+                    <h3 class="font-bold text-lg mb-2 text-indigo-600">Asistente IA ✨</h3>
+                    <div class="flex-1 overflow-y-auto mb-4 p-2 bg-slate-50 rounded-lg text-sm" id="chat-window">
+                        <p class="text-slate-500">¡Hola! Soy tu asistente de Mangel Streaming. ¿En qué puedo ayudarte hoy?</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <input type="text" id="ai-input" class="flex-1 border rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="Pregunta algo...">
+                        <button onclick="askAI()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg font-bold text-sm">Enviar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div x-show="scheduleModal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center z-50 p-4" style="display: none;">
+                <div @click.away="scheduleModal = false" class="bg-white rounded-3xl p-6 max-w-sm w-full shadow-2xl">
+                    <h3 class="font-bold text-lg mb-4 text-indigo-600">Horarios de Atención</h3>
+                    <div class="text-sm space-y-4">
+                        <div class="flex justify-between border-b pb-2"><p>Códigos:</p><p class="font-bold">9am - 6pm</p></div>
+                        <div class="flex justify-between border-b pb-2"><p>Garantías:</p><p class="font-bold">9am - 7pm</p></div>
+                        <div class="flex justify-between border-b pb-2"><p>Ventas:</p><p class="font-bold">9am - 10pm</p></div>
+                        <div class="flex justify-between"><p>Cotización:</p><p class="font-bold">9am - 7pm</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const apiKey = ""; 
+        function appData() {
+            return {
+                aiModal: false,
+                scheduleModal: false,
+                shareCard() { if(navigator.share) navigator.share({title: 'Mangel Streaming', url: window.location.href}); else alert('Enlace copiado al portapapeles'); },
+                saveContact() { 
+                    const vcard = `BEGIN:VCARD\nVERSION:3.0\nFN:Mangel Streaming\nTEL;TYPE=CELL:+573152132737\nURL:https://mangelstreamingonline.wordpress.com\nEND:VCARD`;
+                    const blob = new Blob([vcard], { type: 'text/vcard' });
+                    const url = URL.createObjectURL(blob);
+                    const link = document.createElement('a'); link.href = url; link.download = 'contacto.vcf'; link.click();
+                }
+            }
+        }
+
+        async function askAI() {
+            const input = document.getElementById('ai-input');
+            const chat = document.getElementById('chat-window');
+            const question = input.value;
+            if(!question) return;
+            chat.innerHTML += `<p class="mt-2 text-right font-bold text-indigo-800">${question}</p>`;
+            input.value = '';
+            try {
+                const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ contents: [{ parts: [{ text: `Eres un asistente experto de Mangel Streaming. Responde amablemente: ${question}` }] }] })
+                });
+                const data = await response.json();
+                chat.innerHTML += `<p class="mt-2 text-slate-700">${data.candidates[0].content.parts[0].text}</p>`;
+            } catch (e) { chat.innerHTML += `<p class="mt-2 text-red-500 text-xs">Error de conexión.</p>`; }
+        }
+    </script>
+</body>
+</html>
